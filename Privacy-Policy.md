@@ -1,0 +1,1 @@
+"multi zopflipng gui" does not collect any personal data at all.
